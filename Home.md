@@ -1,1 +1,1 @@
-Welcome to the content-warning-v3 wiki!
+Welcome to the wiki, it's pretty much a work in progress at this point in time, but if you're curious feel free to read over the links on the right.
