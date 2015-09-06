@@ -1,5 +1,22 @@
 Below is a good bit of hooks and filters, if you have any questions just open an issue.
 
+### Hide the dialog on certain pages, regardless of cookies
+```php
+/**
+ * Maybe Show Dialog
+ * @param  bool $bool    Default true
+ * @param  WP_Post  $post_ob A WP_Post object
+ * @return bool           True to show the dialog, false to hide it.
+ */
+function maybe_show_dialog( $bool = true, $post_ob = null ) {
+	if ( isset( $post_obj->ID ) && 1 == $post_obj->ID ) {
+		return false;
+	}
+
+	return $bool;
+}
+add_filter( 'cwv3_should_gate', 'maybe_show_dialog', 10, 2 );
+```
 ### Support Multiple Post Types
 ```php
 /**
