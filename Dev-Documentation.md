@@ -29,6 +29,7 @@ function add_my_post_types( $defaults ) {
 
 	// Now add your post type to the available types
 	$defaults[] = 'my_awesome_post_type_name';
+	return $defaults;
 }
 add_action( 'cwv3_post_types', 'add_my_post_types' );
 ```
