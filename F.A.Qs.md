@@ -7,7 +7,7 @@
 **Q:** I installed your plugin, but it's not working.   
 **A:** Verify your theme has the `wp_head` and `wp_footer` tags, without these, the plugin will not function
 
-**Q:** I set the cookie time to 0, but I don't see the dialog when I change the page.
+**Q:** I set the cookie time to 0, but I don't see the dialog when I change the page.   
 **A:** Cookies are set to session life if a time of 0 is set. Which means you will have that cookie until you close that **window**. Tabbed browsers are not immune to this. You **must** close the window to drop any session cookies.
 
 **Q(s):**
